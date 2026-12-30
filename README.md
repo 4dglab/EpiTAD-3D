@@ -1,6 +1,7 @@
 # EpiTAD-3D
 *v1.0*
 EpiTAD-3D is a tool to reconstruct and visualize 3D chromation structure from Hi-C data.
+![workflow](workflow.png)
 
 ## Usage
 Here introduce the workflow for plotting single locus in chromatin.
