@@ -113,4 +113,4 @@ If you need test data ( `.mcool` files), please contact:
 
 ---
 
-© 2025 **4DGenome Lab, PUMC**. All rights reserved.
+© 2026 **4DGenome Lab, PUMC**. All rights reserved.
